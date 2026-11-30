@@ -9,64 +9,64 @@ importers:
   .:
     dependencies:
       '@paniolo/cli':
-        specifier: ^0.5.112
-        version: 0.5.112
+        specifier: ^0.5.113
+        version: 0.5.113
       chrome-devtools-mcp:
         specifier: 1.10.1
         version: 1.10.1
 
 packages:
 
-  '@paniolo/cli-darwin-arm64@0.5.112':
-    resolution: {integrity: sha512-/SgUR9zgB3sCnwC+6WB97C1u/63C16k4IoaOIaiZl39D9pp3OUL21HAbHgWpDaO6S6AYx1prBpALKMJVzpd2xg==}
+  '@paniolo/cli-darwin-arm64@0.5.113':
+    resolution: {integrity: sha512-+xoPl/YbXfKPjhf4HkxuqFp6XN7jy823NP/IB/vnJ37p6gpScMJv1JDcPJAqoYjyavttaYBSSzZCkgYs2mMA/Q==}
     cpu: [arm64]
     os: [darwin]
     hasBin: true
 
-  '@paniolo/cli-darwin-x64@0.5.112':
-    resolution: {integrity: sha512-K8e05IUVel+U8SeApM/KiOOTpF/lcUe53/AGO3vcjL7/dqj2TTNExMztzVqvnMfKJkO8zdtSt7vZAtN3eWSfgw==}
+  '@paniolo/cli-darwin-x64@0.5.113':
+    resolution: {integrity: sha512-YTgwv6hwlyngIZRHHaby4NsIonDwH3UHHEkylxZrkICpNX2zP09iddEx0xv77/xd4Xg+6CqfH7R/CYgwlQWl7w==}
     cpu: [x64]
     os: [darwin]
     hasBin: true
 
-  '@paniolo/cli-evolve-darwin-arm64@0.1.0':
-    resolution: {integrity: sha512-LyNmSZa8amiKHDloGSViKAM17wK9HPQjt1X8IV0fdyC346zbJZL4r8GEJl3BG0gvG3t6NdDu5AE3bnA7Cjs+BA==}
+  '@paniolo/cli-evolve-darwin-arm64@0.1.1':
+    resolution: {integrity: sha512-L61MLClNQX8qJr+3lVbQA1QOKNNCWfXSKTuGAERaVgGYKCiIFj5AWuORl7WELkjBZUao2LZn0XebGansGX2lag==}
     cpu: [arm64]
     os: [darwin]
 
-  '@paniolo/cli-evolve-darwin-x64@0.1.0':
-    resolution: {integrity: sha512-/0jtuakWuchDvNG4z+10lOqpvnaHac+zTK8nGLo62ADMprxLe7+Q3MxlK8h1uVGHTtYYRaYm/OzKK3i8n2iOTQ==}
+  '@paniolo/cli-evolve-darwin-x64@0.1.1':
+    resolution: {integrity: sha512-9ssVNiXpBIIit2sGAWoJhU1stYyjknXkmUgSd7L6e30fY8B8VmFqqpXNK9eS/H1uyHVbwIBWH4atnDieniDKQQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@paniolo/cli-evolve-linux-arm64@0.1.0':
-    resolution: {integrity: sha512-Wz+rI+FEZgkDjN123crbBRjvUhUlbD+QBPQLBuZabTw9+GUq+4pXWZQeYPXI9W9N8RXleSGFA+j2UDjeAdo11g==}
+  '@paniolo/cli-evolve-linux-arm64@0.1.1':
+    resolution: {integrity: sha512-bqt+ewxAHVd/wGMzCUCKt7jTT7ru/PqvlZJFaC8QE4yz7MCCmOlDHgbUi15aMqIVdaqPkla0JowzRRfTmnh1Cw==}
     cpu: [arm64]
     os: [linux]
 
-  '@paniolo/cli-evolve-linux-x64@0.1.0':
-    resolution: {integrity: sha512-AxzAj0Bdw1AL0Bjh/pF3JCezRKrlCiqSvL3tBqRewOOSTRD4tlVcbVqJ7FQVzH4bcet+ykhTr4/FkltLny+HMg==}
+  '@paniolo/cli-evolve-linux-x64@0.1.1':
+    resolution: {integrity: sha512-bD08FXSB5AZbrUmRkdxi52hnmv+gYmbuyfR6IysPRAnBpjAu/yAUMqpPzql8M1VJ/B/B1TcbxVXQAtArB2m+oA==}
     cpu: [x64]
     os: [linux]
 
-  '@paniolo/cli-evolve-win32-arm64@0.1.0':
-    resolution: {integrity: sha512-hzxE1oiKo2fUpaamPw38cQqQZ5gWSBvZC2uzY2GbN1OX6H0eQXi+RAllvj5hymuz7Pmo5h8gY0LlUjdY+XFs+Q==}
+  '@paniolo/cli-evolve-win32-arm64@0.1.1':
+    resolution: {integrity: sha512-BTfL0YHqTlOnRmRpDm+x5XDh6wPLsgRaVAe2gU3qjycXvDquEzkM69dT9BDvZcxjE3Ja063JNsBiWunA0l1xMg==}
     cpu: [arm64]
     os: [win32]
 
-  '@paniolo/cli-evolve-win32-x64@0.1.0':
-    resolution: {integrity: sha512-jXxoLU9hrGkxgiQBwFQ8ITKpDZ8fF97MSKs6O5pmWl0nY2ftW5FXghy2otO5Z84NPRkX4i+vPuhwIcHEuavWDQ==}
+  '@paniolo/cli-evolve-win32-x64@0.1.1':
+    resolution: {integrity: sha512-+joKY+9paB3IMnn9ZxuvZCdwV4Y3Yw0Nm0OS6yZvd9U1MODYpgYo8D9OFvuDxqydIGZ19zt76dthPmdrHmQ/pQ==}
     cpu: [x64]
     os: [win32]
 
-  '@paniolo/cli-linux-arm64@0.5.112':
-    resolution: {integrity: sha512-J5qPI/03ILhROJ09CnxlKNi9yaO9v3WrBcMvdpN5UABSrPY793D37qt+KE14o7sqVGEOwIwGnyub2qC+BBx4Hg==}
+  '@paniolo/cli-linux-arm64@0.5.113':
+    resolution: {integrity: sha512-fEMaw8Ai+LW9Jz7eHaCOCKrql4nlzzZZGgVKnfAllzVJ5e0Xm2Q4raNuxjv5BoQaFSb34e1kXKrdAH8cscnkOg==}
     cpu: [arm64]
     os: [linux]
     hasBin: true
 
-  '@paniolo/cli-linux-x64@0.5.112':
-    resolution: {integrity: sha512-ksu93b1MlVGAK3p0C8GDsNLGghaCrh0+Z/Om+tPsyT09o36+bVz5pXzXvoReEwvOCdakbykTrUY2A3iYIFazQA==}
+  '@paniolo/cli-linux-x64@0.5.113':
+    resolution: {integrity: sha512-O6DTLqdJmXBhlq/ae+bpSIS7IkhOOrWGuprJ0JBd8lPO16oVj2Zcu+N2rGXnPquBDjaJXkKFa4wuHU+OHWrX/A==}
     cpu: [x64]
     os: [linux]
     hasBin: true
@@ -101,33 +101,33 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@paniolo/cli-mcp-darwin-arm64@0.1.3':
-    resolution: {integrity: sha512-waKn7bpkS3jQBQAET52VFzhWmR5cp9JRWMEQLXsPMLGT63/EBMoJEfM79itFOKpWh2HZ6GkeernDWB9dScUmPg==}
+  '@paniolo/cli-mcp-darwin-arm64@0.1.5':
+    resolution: {integrity: sha512-QUJaEe6AqG3gcEctxHT9d4qOivRsnJT3+wOOcrfp17Y4MzgyqJgiMyXXYFzCuLdE0GSQjC91m8OMonZTUIh5ag==}
     cpu: [arm64]
     os: [darwin]
 
-  '@paniolo/cli-mcp-darwin-x64@0.1.3':
-    resolution: {integrity: sha512-S22B4RSm//bQSWa/H2lj9JGSMfHcHK62xlfEuedFJLSAaEDcMj636fh4mVWz6r9IIkBcvYz9HrxaCnxj1bi+5w==}
+  '@paniolo/cli-mcp-darwin-x64@0.1.5':
+    resolution: {integrity: sha512-32EYvhf4+ckSoPdtWmMvlv7BKtdLRHu6U0bfK5klYsaDk8qdkS7ZVuys2Cb1FVY6p2fGr8qveh4nAMVgGP4HEw==}
     cpu: [x64]
     os: [darwin]
 
-  '@paniolo/cli-mcp-linux-arm64@0.1.3':
-    resolution: {integrity: sha512-zxOlh0R8MeYuIqRLpcJ4CeuL7d2RKVUoYs99FZPbUATQdQRtGHuxMlPyKrW5tkpxeGGkDqYk9ZWN0oQgg0Au8Q==}
+  '@paniolo/cli-mcp-linux-arm64@0.1.5':
+    resolution: {integrity: sha512-6/NuqRBEhWN02WN0/MY/x/dSC7pd/uL0E93Nv9uMkwnK4c3TPkFpBqhMit19HxyFGdhK7BR/j3FgLlwTj5goZA==}
     cpu: [arm64]
     os: [linux]
 
-  '@paniolo/cli-mcp-linux-x64@0.1.3':
-    resolution: {integrity: sha512-tyvcCkfM4ZTHtjpW/CAekUHIn505ImIVekt/ZcIvtR41bGDN5gMEVvMlLAkW/GIY2nkiG/lmEA6dow010uzMCQ==}
+  '@paniolo/cli-mcp-linux-x64@0.1.5':
+    resolution: {integrity: sha512-N5f6ZWYsOvEZ+jP2l+pUcqDFD1V/n/YnsgMqxJixYQ+flS1575w56ykCB5bYgJvvRdlm3vxKFzuqQ4hqNvau4g==}
     cpu: [x64]
     os: [linux]
 
-  '@paniolo/cli-mcp-win32-arm64@0.1.3':
-    resolution: {integrity: sha512-SB1W1u3cmWJu8aDGqTpcY7TBn1jWaw0GpwAU+JfOmEqda7RCV+Yilg4KqIowP9DXQ7YSlam8fLsH205W7g4yrQ==}
+  '@paniolo/cli-mcp-win32-arm64@0.1.5':
+    resolution: {integrity: sha512-dtNelE1VvI26KyyOz/Kwe36KdpiRV045T0CuBnFVla+tCwOkj3oZWIchzl70v5sm5u/+BfFkVg5qCcTDPW/jjQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@paniolo/cli-mcp-win32-x64@0.1.3':
-    resolution: {integrity: sha512-VH4uiiQDeOnNwMiiFb6cuTCYaai+vRap1Fey0pU89lNj5KkVJmtQ0eLY+KKAcFUEBNI1l/F19UkZITF5cPhtUQ==}
+  '@paniolo/cli-mcp-win32-x64@0.1.5':
+    resolution: {integrity: sha512-kTRVXCVPTJdrvBRFJlUDQCM79qcM84kEWrbPadPWw9MuPOcBlE4EGcdHjZBvtrEcBO/yMeSARkRpguhEIPIcpA==}
     cpu: [x64]
     os: [win32]
 
@@ -281,14 +281,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@paniolo/cli-win32-arm64@0.5.112':
-    resolution: {integrity: sha512-bQgu0jzKunla7mK+SVVMnhDA2VK5SzAlPl2QBTjgoghDA4lzw4qEXSSwAgYJ60kNIeLZgX3wxNI/dOmFt4CbIQ==}
+  '@paniolo/cli-win32-arm64@0.5.113':
+    resolution: {integrity: sha512-/74yeoWZ221ZUzOI+7pN5H4Se+a9WBp+TlgqTe+25UMBPW5g9G6+hr2LVxelfZi9htj+vR+nMI9SgDwM8VeKmA==}
     cpu: [arm64]
     os: [win32]
     hasBin: true
 
-  '@paniolo/cli-win32-x64@0.5.112':
-    resolution: {integrity: sha512-o/8pxrkMqphqESZX1PCEINXTa4OOAKssKXJpsN6X6pUZe/1yS7mj+wfrl9+NOKZbJb3n1qHiB/3OCfQ4uNVydg==}
+  '@paniolo/cli-win32-x64@0.5.113':
+    resolution: {integrity: sha512-+Pdu3MkqvbZN4g/z8FPMf94LPyvgY926RM1Vgp8tCOOna7wjOYBz7HijvjOqzJbxOgUQeK/wbmXe/cVHKFlCog==}
     cpu: [x64]
     os: [win32]
     hasBin: true
@@ -323,8 +323,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@paniolo/cli@0.5.112':
-    resolution: {integrity: sha512-JAobQjn+H65ru8MKUw49Z6jo4VJw5o5fQ2XnzW5eRdzC2U5UnpMSlLBHmHVBAsT3+6Q2QlqRC8K1MyR4oobKyg==}
+  '@paniolo/cli@0.5.113':
+    resolution: {integrity: sha512-ADBdtUtnpuhSK9Z6RrNIPrHDlndCY8lotzI7aYBDnXqlYPRnB3e7XfQ9okFSJ1NJTnV1q2DFX5yjZ76U99pj5A==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -343,11 +343,11 @@ packages:
 
 snapshots:
 
-  '@paniolo/cli-darwin-arm64@0.5.112':
+  '@paniolo/cli-darwin-arm64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-darwin-arm64': 0.1.0
+      '@paniolo/cli-evolve-darwin-arm64': 0.1.1
       '@paniolo/cli-maintenance-darwin-arm64': 0.1.0
-      '@paniolo/cli-mcp-darwin-arm64': 0.1.3
+      '@paniolo/cli-mcp-darwin-arm64': 0.1.5
       '@paniolo/cli-qmd-darwin-arm64': 0.1.1
       '@paniolo/cli-queue-darwin-arm64': 0.1.0
       '@paniolo/cli-scan-darwin-arm64': 0.1.1
@@ -356,11 +356,11 @@ snapshots:
       '@paniolo/cli-worktree-darwin-arm64': 0.1.1
     optional: true
 
-  '@paniolo/cli-darwin-x64@0.5.112':
+  '@paniolo/cli-darwin-x64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-darwin-x64': 0.1.0
+      '@paniolo/cli-evolve-darwin-x64': 0.1.1
       '@paniolo/cli-maintenance-darwin-x64': 0.1.0
-      '@paniolo/cli-mcp-darwin-x64': 0.1.3
+      '@paniolo/cli-mcp-darwin-x64': 0.1.5
       '@paniolo/cli-qmd-darwin-x64': 0.1.1
       '@paniolo/cli-queue-darwin-x64': 0.1.0
       '@paniolo/cli-scan-darwin-x64': 0.1.1
@@ -369,29 +369,29 @@ snapshots:
       '@paniolo/cli-worktree-darwin-x64': 0.1.1
     optional: true
 
-  '@paniolo/cli-evolve-darwin-arm64@0.1.0':
+  '@paniolo/cli-evolve-darwin-arm64@0.1.1':
     optional: true
 
-  '@paniolo/cli-evolve-darwin-x64@0.1.0':
+  '@paniolo/cli-evolve-darwin-x64@0.1.1':
     optional: true
 
-  '@paniolo/cli-evolve-linux-arm64@0.1.0':
+  '@paniolo/cli-evolve-linux-arm64@0.1.1':
     optional: true
 
-  '@paniolo/cli-evolve-linux-x64@0.1.0':
+  '@paniolo/cli-evolve-linux-x64@0.1.1':
     optional: true
 
-  '@paniolo/cli-evolve-win32-arm64@0.1.0':
+  '@paniolo/cli-evolve-win32-arm64@0.1.1':
     optional: true
 
-  '@paniolo/cli-evolve-win32-x64@0.1.0':
+  '@paniolo/cli-evolve-win32-x64@0.1.1':
     optional: true
 
-  '@paniolo/cli-linux-arm64@0.5.112':
+  '@paniolo/cli-linux-arm64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-linux-arm64': 0.1.0
+      '@paniolo/cli-evolve-linux-arm64': 0.1.1
       '@paniolo/cli-maintenance-linux-arm64': 0.1.0
-      '@paniolo/cli-mcp-linux-arm64': 0.1.3
+      '@paniolo/cli-mcp-linux-arm64': 0.1.5
       '@paniolo/cli-qmd-linux-arm64': 0.1.1
       '@paniolo/cli-queue-linux-arm64': 0.1.0
       '@paniolo/cli-scan-linux-arm64': 0.1.1
@@ -400,11 +400,11 @@ snapshots:
       '@paniolo/cli-worktree-linux-arm64': 0.1.1
     optional: true
 
-  '@paniolo/cli-linux-x64@0.5.112':
+  '@paniolo/cli-linux-x64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-linux-x64': 0.1.0
+      '@paniolo/cli-evolve-linux-x64': 0.1.1
       '@paniolo/cli-maintenance-linux-x64': 0.1.0
-      '@paniolo/cli-mcp-linux-x64': 0.1.3
+      '@paniolo/cli-mcp-linux-x64': 0.1.5
       '@paniolo/cli-qmd-linux-x64': 0.1.1
       '@paniolo/cli-queue-linux-x64': 0.1.0
       '@paniolo/cli-scan-linux-x64': 0.1.1
@@ -431,22 +431,22 @@ snapshots:
   '@paniolo/cli-maintenance-win32-x64@0.1.0':
     optional: true
 
-  '@paniolo/cli-mcp-darwin-arm64@0.1.3':
+  '@paniolo/cli-mcp-darwin-arm64@0.1.5':
     optional: true
 
-  '@paniolo/cli-mcp-darwin-x64@0.1.3':
+  '@paniolo/cli-mcp-darwin-x64@0.1.5':
     optional: true
 
-  '@paniolo/cli-mcp-linux-arm64@0.1.3':
+  '@paniolo/cli-mcp-linux-arm64@0.1.5':
     optional: true
 
-  '@paniolo/cli-mcp-linux-x64@0.1.3':
+  '@paniolo/cli-mcp-linux-x64@0.1.5':
     optional: true
 
-  '@paniolo/cli-mcp-win32-arm64@0.1.3':
+  '@paniolo/cli-mcp-win32-arm64@0.1.5':
     optional: true
 
-  '@paniolo/cli-mcp-win32-x64@0.1.3':
+  '@paniolo/cli-mcp-win32-x64@0.1.5':
     optional: true
 
   '@paniolo/cli-qmd-darwin-arm64@0.1.1':
@@ -539,11 +539,11 @@ snapshots:
   '@paniolo/cli-wiki-win32-x64@0.1.2':
     optional: true
 
-  '@paniolo/cli-win32-arm64@0.5.112':
+  '@paniolo/cli-win32-arm64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-win32-arm64': 0.1.0
+      '@paniolo/cli-evolve-win32-arm64': 0.1.1
       '@paniolo/cli-maintenance-win32-arm64': 0.1.0
-      '@paniolo/cli-mcp-win32-arm64': 0.1.3
+      '@paniolo/cli-mcp-win32-arm64': 0.1.5
       '@paniolo/cli-qmd-win32-arm64': 0.1.1
       '@paniolo/cli-queue-win32-arm64': 0.1.0
       '@paniolo/cli-scan-win32-arm64': 0.1.1
@@ -552,11 +552,11 @@ snapshots:
       '@paniolo/cli-worktree-win32-arm64': 0.1.1
     optional: true
 
-  '@paniolo/cli-win32-x64@0.5.112':
+  '@paniolo/cli-win32-x64@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-evolve-win32-x64': 0.1.0
+      '@paniolo/cli-evolve-win32-x64': 0.1.1
       '@paniolo/cli-maintenance-win32-x64': 0.1.0
-      '@paniolo/cli-mcp-win32-x64': 0.1.3
+      '@paniolo/cli-mcp-win32-x64': 0.1.5
       '@paniolo/cli-qmd-win32-x64': 0.1.1
       '@paniolo/cli-queue-win32-x64': 0.1.0
       '@paniolo/cli-scan-win32-x64': 0.1.1
@@ -583,13 +583,13 @@ snapshots:
   '@paniolo/cli-worktree-win32-x64@0.1.1':
     optional: true
 
-  '@paniolo/cli@0.5.112':
+  '@paniolo/cli@0.5.113':
     optionalDependencies:
-      '@paniolo/cli-darwin-arm64': 0.5.112
-      '@paniolo/cli-darwin-x64': 0.5.112
-      '@paniolo/cli-linux-arm64': 0.5.112
-      '@paniolo/cli-linux-x64': 0.5.112
-      '@paniolo/cli-win32-arm64': 0.5.112
-      '@paniolo/cli-win32-x64': 0.5.112
+      '@paniolo/cli-darwin-arm64': 0.5.113
+      '@paniolo/cli-darwin-x64': 0.5.113
+      '@paniolo/cli-linux-arm64': 0.5.113
+      '@paniolo/cli-linux-x64': 0.5.113
+      '@paniolo/cli-win32-arm64': 0.5.113
+      '@paniolo/cli-win32-x64': 0.5.113
 
   chrome-devtools-mcp@1.10.1: {}
