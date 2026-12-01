@@ -20,3 +20,5 @@ High-signal non-negotiables for agents working on the BEarth Stories harness. De
 ## Testing and Verification
 
 - **Harness Validation**: Run `pnpm run lint` and `pnpm run check:wiki` after harness changes.
+
+Hello world
