@@ -47,7 +47,7 @@
 			"source": "paniolo-ai/skills",
 			"sourceType": "github",
 			"skillPath": "skills/paniolo-shared-browser/SKILL.md",
-			"computedHash": "1631ac592893ed2e0afa45d2f76334a07ec02f684fef6a1529f50e04a5b928e2",
+			"computedHash": "b7be0611cf042ede56f0d66844cd387edbd8f8ca19b5a6401e3970ba31fa4ed2",
 			"resolvedRef": "main"
 		},
 		"paniolo-skill": {
@@ -55,20 +55,6 @@
 			"sourceType": "github",
 			"skillPath": "skills/paniolo-skill/SKILL.md",
 			"computedHash": "87927c73a7d9ee5a1d2707885f6e0fa60e8e0ef0944d602e67b1aa3b86f3ef64",
-			"resolvedRef": "main"
-		},
-		"paniolo-stale": {
-			"source": "paniolo-ai/skills",
-			"sourceType": "github",
-			"skillPath": "skills/paniolo-stale/SKILL.md",
-			"computedHash": "4d6594608b160263b1da6105ba581037463c31c4641d0abfeadda0706a9dc57e",
-			"resolvedRef": "main"
-		},
-		"paniolo-stale-remediate": {
-			"source": "paniolo-ai/skills",
-			"sourceType": "github",
-			"skillPath": "skills/paniolo-stale-remediate/SKILL.md",
-			"computedHash": "ab707688bd15dfed53582c871d3dc4e91d1f59a2a7efb9357920a5ed2d88be52",
 			"resolvedRef": "main"
 		},
 		"paniolo-typescript": {
@@ -89,7 +75,7 @@
 			"source": "paniolo-ai/skills",
 			"sourceType": "github",
 			"skillPath": "skills/paniolo-wiki/SKILL.md",
-			"computedHash": "b7ba60ab1a28677ab65ac26a6abe91a4d84b92f22d74bc480969297bc12b626e",
+			"computedHash": "095942c9cdfc8316790ee823bc93ac20733f925e9737b3faf5de916d7d81bbf7",
 			"resolvedRef": "main"
 		},
 		"paniolo-writing": {
