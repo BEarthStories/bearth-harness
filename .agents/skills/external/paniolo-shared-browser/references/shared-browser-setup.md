@@ -1,7 +1,7 @@
 ---
 source-slug: shared-browser-setup
-source-hash: acff3b3afecaf5e9e32ce76792640a36e1b0061043e40aa9d26f34e116b1b777
-bundled: 2026-10-16
+source-hash: 345a592815bec88e8b0062d06416f2cdb00d42be9bf2ccb395c0c4f4969477a4
+bundled: 2026-12-01
 title: Shared Browser Setup
 type: concept
 tags:
@@ -10,7 +10,7 @@ tags:
 - webmcp
 - agents
 - setup
-updated: 2026-10-05
+updated: 2026-12-01
 ---
 
 # Shared Browser Setup
@@ -18,6 +18,11 @@ updated: 2026-10-05
 A shared browser is one Chrome window that a human and an agent both control. The human uses the mouse and keyboard. The agent attaches over the Chrome DevTools Protocol and sees the same DOM, console, and session.
 
 Setup used to be the long part of this: a separate browser MCP server pinned in `package.json`, plus a config block for every vendor. None of that applies from `@paniolo/cli` 0.5.76. The `browser_*` tools live on the Paniolo MCP server the harness already configures, so if `query` works in this host, the browser tools work too.
+
+"Paniolo browser" means the shared browser launched by `paniolo browser`.
+For a question about its current URL or open page, inspect the existing
+session with `browser_tabs` or `paniolo browser tabs`; no launch or navigation
+is needed. Use this dedicated connection to identify the shared session.
 
 ## Check first
 
@@ -78,6 +83,34 @@ Stops the instance over CDP — its own shutdown path, so profile state is
 flushed rather than truncated — and keeps the profile. `--wipe-profile`
 discards it, sign-ins included. Never `taskkill /IM chrome.exe`; that closes
 the human's other windows too.
+
+## CLI parity and fallback
+
+Every `browser_*` MCP tool has a `paniolo browser <command>` equivalent. `launch` and `teardown` exist only as CLI commands.
+
+| MCP tool | CLI command |
+| --- | --- |
+| `browser_tabs` | `paniolo browser tabs` |
+| `browser_navigate` | `paniolo browser navigate` |
+| `browser_eval` | `paniolo browser eval` |
+| `browser_wait_for` | `paniolo browser wait-for` |
+| `browser_console` | `paniolo browser console` |
+| `browser_screenshot` | `paniolo browser screenshot` |
+| `browser_click` | `paniolo browser click` |
+| `browser_fill` | `paniolo browser fill` |
+| `browser_type` | `paniolo browser type` |
+| `browser_webmcp_list` | `paniolo browser webmcp-list` |
+| `browser_webmcp_call` | `paniolo browser webmcp-call` |
+| (none) | `paniolo browser launch` |
+| (none) | `paniolo browser teardown` |
+
+Run `paniolo browser --help` for the current list. Flags may differ from the MCP arguments; check `paniolo browser <command> --help`.
+
+If the Paniolo MCP server is missing or has crashed, use the CLI commands instead of stopping, and verify the page the same way with `paniolo browser tabs`. Still report the MCP failure, because the CLI fallback hides it. When the tools are absent because the host never loaded the server, fix the host setup first.
+
+## Sandboxed hosts
+
+In a sandboxed agent host (observed in Antigravity), `paniolo browser tabs` run inside the sandbox fails with `Refusing to attach to 127.0.0.1:9222: it is not the dedicated Paniolo instance`. The same command run outside the sandbox succeeds. Run `paniolo browser` commands outside the sandbox. This is a host-specific observation, not a Paniolo bug; the root cause is unconfirmed.
 
 ## Why the write tools ask
 
