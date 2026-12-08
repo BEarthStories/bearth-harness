@@ -33,7 +33,7 @@
 			"source": "paniolo-ai/skills",
 			"sourceType": "github",
 			"skillPath": "skills/paniolo-qmd/SKILL.md",
-			"computedHash": "226196971fc26df1e8653a6894f21020ce096595fa3ff790ced23ac3c052c320",
+			"computedHash": "b69efe8d963d2ef9b23ae239a38de231c373a64b27859e72ae9cf4d46265b815",
 			"resolvedRef": "main"
 		},
 		"paniolo-safety-and-git": {
@@ -54,7 +54,7 @@
 			"source": "paniolo-ai/skills",
 			"sourceType": "github",
 			"skillPath": "skills/paniolo-skill/SKILL.md",
-			"computedHash": "87927c73a7d9ee5a1d2707885f6e0fa60e8e0ef0944d602e67b1aa3b86f3ef64",
+			"computedHash": "40739fe1bd42457ba52a609e072206fa63f1576863831132915af872f14b4713",
 			"resolvedRef": "main"
 		},
 		"paniolo-typescript": {
