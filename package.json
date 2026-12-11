@@ -21,7 +21,7 @@
 		"skills:update": "paniolo skills update"
 	},
 	"dependencies": {
-		"@paniolo/cli": "^0.5.120",
+		"@paniolo/cli": "^0.5.121",
 		"chrome-devtools-mcp": "1.10.1"
 	},
 	"engines": {
